@@ -1,0 +1,321 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* PistolDuelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* PistolDuelApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* DuelScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* DuelScene.swift */; };
+		A10000000000000000000004 /* GameSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* GameSession.swift */; };
+		A10000000000000000000005 /* GameMatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* GameMatch.swift */; };
+		A10000000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* Assets.xcassets */; };
+		A10000000000000000000007 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* PrivacyInfo.xcprivacy */; };
+		A10000000000000000000008 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* SwiftUI.framework */; };
+		A10000000000000000000009 /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* SpriteKit.framework */; };
+		A10000000000000000000011 /* DuelPhysics.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000011 /* DuelPhysics.swift */; };
+		A10000000000000000000012 /* GameAudioController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000012 /* GameAudioController.swift */; };
+		A10000000000000000000013 /* DuelTheme.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000013 /* DuelTheme.wav */; };
+		A10000000000000000000014 /* PistolShot.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000014 /* PistolShot.wav */; };
+		A10000000000000000000015 /* WallRicochet.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000015 /* WallRicochet.wav */; };
+		A10000000000000000000016 /* PistolClank.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000016 /* PistolClank.wav */; };
+		A10000000000000000000017 /* PausableGameClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000017 /* PausableGameClock.swift */; };
+		A10000000000000000000018 /* Explosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000018 /* Explosion.wav */; };
+		A10000000000000000000019 /* StartupIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000019 /* StartupIntroView.swift */; };
+		A10000000000000000000020 /* StartupIdent.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* StartupIdent.wav */; };
+		A10000000000000000000021 /* MenuTheme.wav in Resources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* MenuTheme.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* PistolDuelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PistolDuelApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* DuelScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuelScene.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSession.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* GameMatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMatch.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000000000000000000007 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B10000000000000000000008 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B10000000000000000000009 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SpriteKit.framework; path = System/Library/Frameworks/SpriteKit.framework; sourceTree = SDKROOT; };
+		B10000000000000000000010 /* PistolDuel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PistolDuel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000011 /* DuelPhysics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuelPhysics.swift; sourceTree = "<group>"; };
+		B10000000000000000000012 /* GameAudioController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameAudioController.swift; sourceTree = "<group>"; };
+		B10000000000000000000013 /* DuelTheme.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = DuelTheme.wav; sourceTree = "<group>"; };
+		B10000000000000000000014 /* PistolShot.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = PistolShot.wav; sourceTree = "<group>"; };
+		B10000000000000000000015 /* WallRicochet.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = WallRicochet.wav; sourceTree = "<group>"; };
+		B10000000000000000000016 /* PistolClank.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = PistolClank.wav; sourceTree = "<group>"; };
+		B10000000000000000000017 /* PausableGameClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PausableGameClock.swift; sourceTree = "<group>"; };
+		B10000000000000000000018 /* Explosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Explosion.wav; sourceTree = "<group>"; };
+		B10000000000000000000019 /* StartupIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupIntroView.swift; sourceTree = "<group>"; };
+		B10000000000000000000020 /* StartupIdent.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = StartupIdent.wav; sourceTree = "<group>"; };
+		B10000000000000000000021 /* MenuTheme.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = MenuTheme.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000008 /* SwiftUI.framework in Frameworks */,
+				A10000000000000000000009 /* SpriteKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000002 /* Sources/PistolDuelApp */,
+				D10000000000000000000003 /* Sources/PistolDuelCore */,
+				B10000000000000000000006 /* Assets.xcassets */,
+				B10000000000000000000007 /* PrivacyInfo.xcprivacy */,
+				D10000000000000000000004 /* Frameworks */,
+				D10000000000000000000006 /* Resources/Audio */,
+				D10000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10000000000000000000002 /* Sources/PistolDuelApp */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* PistolDuelApp.swift */,
+				B10000000000000000000002 /* ContentView.swift */,
+				B10000000000000000000019 /* StartupIntroView.swift */,
+				B10000000000000000000003 /* DuelScene.swift */,
+				B10000000000000000000004 /* GameSession.swift */,
+				B10000000000000000000012 /* GameAudioController.swift */,
+			);
+			path = Sources/PistolDuelApp;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000003 /* Sources/PistolDuelCore */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000005 /* GameMatch.swift */,
+				B10000000000000000000011 /* DuelPhysics.swift */,
+				B10000000000000000000017 /* PausableGameClock.swift */,
+			);
+			path = Sources/PistolDuelCore;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000004 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000008 /* SwiftUI.framework */,
+				B10000000000000000000009 /* SpriteKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000010 /* PistolDuel.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D10000000000000000000006 /* Resources/Audio */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000013 /* DuelTheme.wav */,
+				B10000000000000000000014 /* PistolShot.wav */,
+				B10000000000000000000015 /* WallRicochet.wav */,
+				B10000000000000000000016 /* PistolClank.wav */,
+				B10000000000000000000018 /* Explosion.wav */,
+				B10000000000000000000020 /* StartupIdent.wav */,
+				B10000000000000000000021 /* MenuTheme.wav */,
+			);
+			path = Resources/Audio;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000000000000000000001 /* PistolDuel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000000000000000000002 /* Build configuration list for PBXNativeTarget "PistolDuel" */;
+			buildPhases = (
+				C10000000000000000000001 /* Frameworks */,
+				C10000000000000000000003 /* Sources */,
+				C10000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PistolDuel;
+			productName = PistolDuel;
+			productReference = B10000000000000000000010 /* PistolDuel.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E10000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F10000000000000000000001 /* Build configuration list for PBXProject "PistolDuel" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10000000000000000000001;
+			productRefGroup = D10000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000000000000000000001 /* PistolDuel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C10000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000006 /* Assets.xcassets in Resources */,
+				A10000000000000000000007 /* PrivacyInfo.xcprivacy in Resources */,
+				A10000000000000000000013 /* DuelTheme.wav in Resources */,
+				A10000000000000000000014 /* PistolShot.wav in Resources */,
+				A10000000000000000000015 /* WallRicochet.wav in Resources */,
+				A10000000000000000000016 /* PistolClank.wav in Resources */,
+				A10000000000000000000018 /* Explosion.wav in Resources */,
+				A10000000000000000000020 /* StartupIdent.wav in Resources */,
+				A10000000000000000000021 /* MenuTheme.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* PistolDuelApp.swift in Sources */,
+				A10000000000000000000002 /* ContentView.swift in Sources */,
+				A10000000000000000000019 /* StartupIntroView.swift in Sources */,
+				A10000000000000000000003 /* DuelScene.swift in Sources */,
+				A10000000000000000000004 /* GameSession.swift in Sources */,
+				A10000000000000000000005 /* GameMatch.swift in Sources */,
+				A10000000000000000000011 /* DuelPhysics.swift in Sources */,
+				A10000000000000000000012 /* GameAudioController.swift in Sources */,
+				A10000000000000000000017 /* PausableGameClock.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F10000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F10000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F10000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6Y82YPQQX3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Рикошет";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nikita.lobachevsky.PistolDuel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F10000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6Y82YPQQX3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Рикошет";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nikita.lobachevsky.PistolDuel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000000000000000000001 /* Build configuration list for PBXProject "PistolDuel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000003 /* Debug */,
+				F10000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000000000000000000002 /* Build configuration list for PBXNativeTarget "PistolDuel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000005 /* Debug */,
+				F10000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000002 /* Project object */;
+}
